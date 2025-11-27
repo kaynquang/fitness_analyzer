@@ -29,11 +29,11 @@ def main():
         ref_data = np.load(model_path, allow_pickle=True).item()
         ref_mean = ref_data["mean"]
         ref_std = ref_data["std"]
-        print(f"✅ Loaded model: {model_path}")
+        print(f"Loaded model: {model_path}")
         print(f"   Exercise: {config['name']}")
         print(f"   Reference bottom: {ref_mean:.2f}° ± {ref_std:.2f}°\n")
     except FileNotFoundError:
-        print(f"❌ Model not found: {model_path}")
+        print(f"Model not found: {model_path}")
         print("Run 'python train.py' first to create models.")
         return
     
@@ -46,7 +46,7 @@ def main():
     
     cap = cv2.VideoCapture(video_path)
     if not cap.isOpened():
-        print(f"❌ Cannot open video: {video_path}")
+        print(f"Cannot open video: {video_path}")
         return
     
     pose = PoseEstimator()

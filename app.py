@@ -23,7 +23,7 @@ class FitnessApp(ctk.CTk):
         super().__init__()
         
         # Window setup
-        self.title("💪 Fitness Analyzer")
+        self.title("Fitness Analyzer")
         self.geometry("1200x800")
         self.resizable(True, True)
         
@@ -55,7 +55,7 @@ class FitnessApp(ctk.CTk):
         # Title
         title = ctk.CTkLabel(
             self.main_container,
-            text="💪 Fitness Analyzer",
+            text="Fitness Analyzer",
             font=ctk.CTkFont(size=36, weight="bold")
         )
         title.pack(pady=30)
@@ -138,7 +138,7 @@ class FitnessApp(ctk.CTk):
         # Webcam button
         webcam_btn = ctk.CTkButton(
             source_frame,
-            text="📷 Use Webcam",
+            text="Use Webcam",
             command=lambda: self.start_workout("webcam"),
             font=ctk.CTkFont(size=16),
             width=200,
@@ -149,7 +149,7 @@ class FitnessApp(ctk.CTk):
         # Upload button
         upload_btn = ctk.CTkButton(
             source_frame,
-            text="📁 Upload Video",
+            text="Upload Video",
             command=self.upload_video,
             font=ctk.CTkFont(size=16),
             width=200,
@@ -266,7 +266,7 @@ class FitnessApp(ctk.CTk):
         # Stop button
         stop_btn = ctk.CTkButton(
             control_frame,
-            text="⏹️ Stop Workout",
+            text="Stop Workout",
             command=self.stop_workout,
             font=ctk.CTkFont(size=16),
             width=200,
@@ -279,7 +279,7 @@ class FitnessApp(ctk.CTk):
         # Rest timer button (for between sets)
         self.rest_btn = ctk.CTkButton(
             control_frame,
-            text="⏸️ Take Rest",
+            text="Take Rest",
             command=self.toggle_pause,
             font=ctk.CTkFont(size=16),
             width=200,
@@ -368,7 +368,7 @@ class FitnessApp(ctk.CTk):
         # Title
         title = ctk.CTkLabel(
             self.main_container,
-            text="🎉 Workout Complete!",
+            text="Workout Complete!",
             font=ctk.CTkFont(size=36, weight="bold")
         )
         title.pack(pady=30)
@@ -422,7 +422,7 @@ class FitnessApp(ctk.CTk):
         # Save session button
         save_btn = ctk.CTkButton(
             btn_frame,
-            text="💾 Save Session",
+            text="Save Session",
             command=self.save_session,
             font=ctk.CTkFont(size=16),
             width=200,
@@ -433,7 +433,7 @@ class FitnessApp(ctk.CTk):
         # New workout button
         new_btn = ctk.CTkButton(
             btn_frame,
-            text="🔄 New Workout",
+            text="New Workout",
             command=self.show_setup_screen,
             font=ctk.CTkFont(size=16),
             width=200,

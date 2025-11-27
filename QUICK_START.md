@@ -1,4 +1,4 @@
-# 🚀 Quick Start Guide - Desktop App
+# Quick Start Guide - Desktop App
 
 ## Launch the App
 
@@ -12,22 +12,22 @@ python app.py
 
 ## How to Use
 
-### 1️⃣ Setup Screen
+### 1. Setup Screen
 
 **Choose Exercise:**
-- ✅ Squat - Measures hip-knee-ankle angle
-- ✅ Push-up - Measures shoulder-elbow-wrist angle  
-- ✅ Hard Push-up - Stricter push-up requirements
+- Squat - Measures hip-knee-ankle angle
+- Push-up - Measures shoulder-elbow-wrist angle  
+- Hard Push-up - Stricter push-up requirements
 
 **Set Workout Parameters:**
 - **Reps per Set**: How many reps in each set (e.g., 10)
 - **Number of Sets**: How many sets total (e.g., 3)
 
 **Choose Video Source:**
-- 📷 **Use Webcam** - Real-time analysis with your camera
-- 📁 **Upload Video** - Analyze a pre-recorded video file
+- **Use Webcam** - Real-time analysis with your camera
+- **Upload Video** - Analyze a pre-recorded video file
 
-### 2️⃣ Workout Screen
+### 2. Workout Screen
 
 **What You'll See:**
 - **Live video feed** with pose detection
@@ -35,19 +35,19 @@ python app.py
 - **Rep counter** with set progress
 - **Form quality** percentage (good vs bad reps)
 - **Feedback banner** after each rep:
-  - ✅ GOOD FORM
-  - ⚠️ TOO DEEP
-  - ⚠️ NOT DEEP ENOUGH
+  - GOOD FORM
+  - TOO DEEP
+  - NOT DEEP ENOUGH
 
 **Controls:**
-- **⏸️ Take Rest** - Pause between sets
-- **⏹️ Stop Workout** - End session early
+- **Take Rest** - Pause between sets
+- **Stop Workout** - End session early
 
 **Auto-progression:**
 - Completes set → Shows rest message → Starts next set
 - Completes all sets → Shows results automatically
 
-### 3️⃣ Results Screen
+### 3. Results Screen
 
 **Statistics Shown:**
 - Total reps completed
@@ -57,10 +57,10 @@ python app.py
 - Total workout duration
 
 **Actions:**
-- **💾 Save Session** - Save workout data to JSON file
-- **🔄 New Workout** - Start a new session
+- **Save Session** - Save workout data to JSON file
+- **New Workout** - Start a new session
 
-## 📊 Session Files
+## Session Files
 
 Sessions are saved to: `data/sessions/session_YYYYMMDD_HHMMSS_<exercise>.json`
 
@@ -70,7 +70,7 @@ Contains:
 - Form feedback for each rep
 - Timestamps and duration
 
-## 💡 Tips
+## Tips
 
 ### For Best Results:
 
@@ -91,9 +91,9 @@ Contains:
 
 ### Form Feedback:
 
-- **✅ GOOD FORM**: Angle within reference range - Keep it up!
-- **⚠️ TOO DEEP**: Going deeper than reference - Risk of injury
-- **⚠️ NOT DEEP ENOUGH**: Not reaching proper depth - Won't count as good rep
+- **GOOD FORM**: Angle within reference range - Keep it up!
+- **TOO DEEP**: Going deeper than reference - Risk of injury
+- **NOT DEEP ENOUGH**: Not reaching proper depth - Won't count as good rep
 
 ### Accuracy Target:
 
@@ -101,7 +101,7 @@ Contains:
 - **60-80%** = Good, room for improvement  
 - **<60%** = Focus on form over speed
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### "Model Not Found" Error
 ```bash
@@ -124,12 +124,12 @@ This creates reference models from your training videos.
 - Wear contrasting colors
 - Ensure full body is visible
 
-## 📱 Keyboard Shortcuts
+## Keyboard Shortcuts
 
 - **Q** - Quit video window (if using old evaluate.py)
 - **ESC** - Close app windows
 
-## 🎯 Example Workout Flow
+## Example Workout Flow
 
 ```
 1. Open app → python app.py
@@ -144,7 +144,7 @@ This creates reference models from your training videos.
 10. Start new workout or quit
 ```
 
-## 📈 Progressive Training
+## Progressive Training
 
 Track your improvement:
 - Check saved sessions in `data/sessions/`
@@ -152,7 +152,7 @@ Track your improvement:
 - Reduce average rep time as you get stronger
 - Maintain 80%+ form quality as you increase reps
 
-## 🆘 Need Help?
+## Need Help?
 
 Check the main README.md for:
 - Full project documentation

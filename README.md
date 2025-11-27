@@ -2,25 +2,25 @@
 
 Hệ thống phân tích tư thế tập luyện với Computer Vision, hỗ trợ nhiều động tác khác nhau.
 
-## 🎯 Tính Năng
+## Tính Năng
 
-- ✅ **Desktop App với GUI đẹp**: Modern UI với CustomTkinter
-- ✅ **Multi-exercise support**: Squat, Push-up, Hard Push-up (có thể mở rộng)
-- ✅ **Pose detection**: Sử dụng MediaPipe Pose (33 landmarks)
-- ✅ **Rep counting**: Đếm số lần tự động với state machine
-- ✅ **Form evaluation**: So sánh với reference models
-- ✅ **Real-time feedback**: Phản hồi tức thì về form tập
-- ✅ **Session tracking**: Lưu lại workout sessions với statistics
-- ✅ **Webcam & Video support**: Chọn camera hoặc upload video
+- **Desktop App với GUI đẹp**: Modern UI với CustomTkinter
+- **Multi-exercise support**: Squat, Push-up, Hard Push-up (có thể mở rộng)
+- **Pose detection**: Sử dụng MediaPipe Pose (33 landmarks)
+- **Rep counting**: Đếm số lần tự động với state machine
+- **Form evaluation**: So sánh với reference models
+- **Real-time feedback**: Phản hồi tức thì về form tập
+- **Session tracking**: Lưu lại workout sessions với statistics
+- **Webcam & Video support**: Chọn camera hoặc upload video
 
-## 📁 Cấu Trúc Project
+## Cấu Trúc Project
 
 ```
 fitness_analyzer/
-├── app.py                 # 🆕 Desktop App (GUI chính)
+├── app.py                 # Desktop App (GUI chính)
 ├── config.py              # Configs cho từng động tác
-├── session_tracker.py     # 🆕 Session & statistics tracking
-├── video_processor.py     # 🆕 Video processing logic
+├── session_tracker.py     # Session & statistics tracking
+├── video_processor.py     # Video processing logic
 ├── extract.py             # Trích xuất landmarks từ video
 ├── train.py               # Tạo reference models
 ├── evaluate.py            # Đánh giá real-time (CLI)
@@ -29,7 +29,7 @@ fitness_analyzer/
 ├── utils.py               # Helper functions
 ├── requirements.txt       # Dependencies
 ├── README.md              # Documentation chính
-├── QUICK_START.md         # 🆕 Hướng dẫn sử dụng app
+├── QUICK_START.md         # Hướng dẫn sử dụng app
 │
 ├── data/
 │   ├── correct/           # Videos chuẩn (để training)
@@ -38,13 +38,13 @@ fitness_analyzer/
 │   │   └── hard-pushup/
 │   ├── extracted/         # CSV landmarks
 │   ├── models/            # Reference models (.npy)
-│   ├── sessions/          # 🆕 Saved workout sessions
+│   ├── sessions/          # Saved workout sessions
 │   └── test/              # Videos test
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
-### Chạy Web App (Streamlit) - Khuyên dùng! ✨
+### Chạy Web App (Streamlit) - Khuyên dùng!
 
 ```bash
 # 1. Activate environment
@@ -56,7 +56,7 @@ streamlit run streamlit_app.py
 
 App sẽ tự động mở tại: **http://localhost:8501**
 
-**✅ Đã chạy thành công!** - Xem [RUN_APP.md](RUN_APP.md) để biết thêm chi tiết
+**Đã chạy thành công!** - Xem [RUN_APP.md](RUN_APP.md) để biết thêm chi tiết
 
 ---
 
@@ -70,7 +70,7 @@ python app.py  # Cần Python có tkinter support
 
 ---
 
-## 🛠️ Advanced Setup
+## Advanced Setup
 
 ### 1. Cài đặt dependencies
 
@@ -87,7 +87,7 @@ pip install -r requirements.txt
 - `data/correct/pushup/` - Videos push-up thường
 - `data/correct/hard-pushup/` - Videos push-up khó
 
-## 📊 Training Pipeline (Chỉ cần 1 lần)
+## Training Pipeline (Chỉ cần 1 lần)
 
 ### Bước 1: Extract Landmarks
 
@@ -130,7 +130,7 @@ Ví dụ:
 python evaluate.py squat data/test/squats1.mp4
 ```
 
-## ⚙️ Config System
+## Config System
 
 Mỗi động tác có config riêng trong `config.py`:
 
@@ -154,7 +154,7 @@ EXERCISE_CONFIGS = {
 }
 ```
 
-## 🔧 Thêm Động Tác Mới
+## Thêm Động Tác Mới
 
 1. **Thêm videos** vào `data/correct/<exercise_name>/`
 
@@ -172,7 +172,7 @@ EXERCISE_CONFIGS = {
 
 4. **Chạy lại pipeline**: extract → train → evaluate
 
-## 📈 Models Hiện Tại
+## Models Hiện Tại
 
 | Exercise | Mean Angle | Std Dev | Samples |
 |----------|------------|---------|---------|
@@ -180,18 +180,18 @@ EXERCISE_CONFIGS = {
 | Push-up | 76.71° | 15.14° | 216 |
 | Hard Push-up | 80.94° | 27.89° | 168 |
 
-## 🎮 Controls
+## Controls
 
 - **Q**: Quit
 - **SPACE**: Restart (trong squat_app.py)
 
-## 📝 Notes
+## Notes
 
 - **Camera**: Uncomment `cv2.VideoCapture(0)` trong `main.py` để dùng webcam
 - **Thresholds**: Điều chỉnh trong `config.py` nếu feedback không chính xác
 - **Models**: Chạy lại `train.py` mỗi khi thêm videos mới
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 **Lỗi "Model not found"**
 ```bash
@@ -207,7 +207,7 @@ python extract.py
 - Check đường dẫn file
 - Đảm bảo format video hợp lệ (.mp4)
 
-## 📚 Dependencies
+## Dependencies
 
 - opencv-python - Video processing
 - mediapipe - Pose detection

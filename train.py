@@ -46,7 +46,7 @@ def train_exercise_model(exercise_type, config):
             csv_files.append(fname)
     
     if not csv_files:
-        print(f"⚠️  No CSV files found for {exercise_type}")
+        print(f"Warning: No CSV files found for {exercise_type}")
         return None
     
     print(f"Found {len(csv_files)} files: {csv_files}")
@@ -90,7 +90,7 @@ def train_exercise_model(exercise_type, config):
             print(f"    Found {len(bottoms)} bottom positions")
     
     if len(bottom_angles) == 0:
-        print(f"❌ No bottom angles found for {exercise_type}")
+        print(f"Error: No bottom angles found for {exercise_type}")
         return None
     
     # Calculate statistics
@@ -112,7 +112,7 @@ def train_exercise_model(exercise_type, config):
     output_path = config['model_path']
     np.save(output_path, model_data)
     
-    print(f"\n✅ Model saved to: {output_path}")
+    print(f"\nModel saved to: {output_path}")
     print(f"   Mean: {mean_bottom:.2f}°")
     print(f"   Std:  {std_bottom:.2f}°")
     print(f"   Range: [{min_bottom:.2f}°, {max_bottom:.2f}°]")
@@ -122,7 +122,7 @@ def train_exercise_model(exercise_type, config):
 
 
 def main():
-    print("\n🏋️  TRAINING REFERENCE MODELS FOR ALL EXERCISES")
+    print("\nTRAINING REFERENCE MODELS FOR ALL EXERCISES")
     print("="*60)
     
     exercises = list_exercises()
@@ -136,7 +136,7 @@ def main():
             results[exercise_type] = result
     
     print(f"\n{'='*60}")
-    print(f"✅ TRAINING COMPLETE!")
+    print(f"TRAINING COMPLETE!")
     print(f"Successfully trained {len(results)}/{len(exercises)} models")
     print(f"{'='*60}\n")
 

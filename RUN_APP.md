@@ -1,6 +1,6 @@
-# 🚀 How to Run the App
+# How to Run the App
 
-## ✅ ĐANG CHẠY! 
+## ĐANG CHẠY! 
 
 App đã được start tại: **http://localhost:8501**
 
@@ -8,7 +8,7 @@ Mở browser và truy cập link trên để sử dụng app!
 
 ---
 
-## 📱 Web App (Streamlit) - RECOMMENDED
+## Web App (Streamlit) - RECOMMENDED
 
 **Chạy lần đầu:**
 ```bash
@@ -19,16 +19,16 @@ streamlit run streamlit_app.py
 **App sẽ tự động mở trong browser** tại http://localhost:8501
 
 ### Features:
-- ✅ **Không cần tkinter** - Chạy trên web browser
-- ✅ **Modern UI** - Clean, responsive design
-- ✅ **Real-time updates** - Stats update live
-- ✅ **Webcam & Upload** - Hỗ trợ cả 2 nguồn
-- ✅ **Session tracking** - Lưu workout sessions
-- ✅ **Easy to use** - Giao diện trực quan
+- **Không cần tkinter** - Chạy trên web browser
+- **Modern UI** - Clean, responsive design
+- **Real-time updates** - Stats update live
+- **Webcam & Upload** - Hỗ trợ cả 2 nguồn
+- **Session tracking** - Lưu workout sessions
+- **Easy to use** - Giao diện trực quan
 
 ---
 
-## 🖥️ Desktop App (CustomTkinter) - Alternative
+## Desktop App (CustomTkinter) - Alternative
 
 **Chỉ dùng nếu Python có tkinter support:**
 
@@ -41,26 +41,26 @@ python app.py
 
 ---
 
-## 🎯 Usage Flow
+## Usage Flow
 
-### 1️⃣ Setup Screen
+### 1. Setup Screen
 - Chọn exercise (Squat/Push-up/Hard Push-up)
 - Set reps và sets
 - Chọn Webcam hoặc Upload video
 
-### 2️⃣ Workout Screen  
+### 2. Workout Screen  
 - Real-time video với pose detection
 - Rep counter & form feedback
 - Progress tracking
 
-### 3️⃣ Results Screen
+### 3. Results Screen
 - Statistics summary
 - Save session
 - Start new workout
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### App không mở?
 ```bash
@@ -93,7 +93,7 @@ python train.py
 
 ---
 
-## 📊 Keyboard Shortcuts (trong Streamlit)
+## Keyboard Shortcuts (trong Streamlit)
 
 - **Ctrl/Cmd + R** - Reload app
 - **M** - Collapse/expand menu
@@ -101,7 +101,7 @@ python train.py
 
 ---
 
-## 🆘 Need Help?
+## Need Help?
 
 1. Check console output for errors
 2. Verify models exist in `data/models/`
@@ -110,7 +110,7 @@ python train.py
 
 ---
 
-## 💡 Pro Tips
+## Pro Tips
 
 **Tối ưu performance:**
 - Đóng các tabs browser khác
@@ -125,8 +125,8 @@ python train.py
 
 ---
 
-## 🎉 You're All Set!
+## You're All Set!
 
 App đang chạy tại: http://localhost:8501
 
-Happy training! 💪
+Happy training!
